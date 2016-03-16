@@ -3,7 +3,7 @@
 ### Dependencies:
 
 ```
-sudo apt-get install scons libsdl1.2-dev libsdl1.2debian git libgtk2.0-dev
+sudo apt-get install scons libsdl1.2-dev libsdl1.2debian git libgtk2.0-dev build-essential
 ```
 
 ```
