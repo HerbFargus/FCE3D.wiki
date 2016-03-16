@@ -19,6 +19,10 @@ sudo apt-get install liblua5.1
 ```
 
 ```
+sudo scons
+```
+
+```
 sudo scons GTK=1 install
 ```
 
